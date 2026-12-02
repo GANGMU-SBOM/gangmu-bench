@@ -240,19 +240,19 @@
 - id: libcoap-4.2.1
   git: https://github.com/obgm/libcoap
   ref: v4.2.1
-  expect: {rule: generic/libcoap, version: '4.2.1'}
+  expect: {rule: generic/libcoap, version: '4.2.1', bundled: [generic/uthash]}
   variants: [pristine, {strip: [ChangeLog]}]
 
 - id: libcoap-4.3.0
   git: https://github.com/obgm/libcoap
   ref: v4.3.0
-  expect: {rule: generic/libcoap, version: '4.3.0'}
+  expect: {rule: generic/libcoap, version: '4.3.0', bundled: [generic/uthash]}
   variants: [pristine, {strip: [ChangeLog]}]
 
 - id: libcoap-4.3.5
   git: https://github.com/obgm/libcoap
   ref: v4.3.5
-  expect: {rule: generic/libcoap, version: '4.3.5'}
+  expect: {rule: generic/libcoap, version: '4.3.5', bundled: [generic/uthash]}
   variants: [pristine, {strip: [ChangeLog]}]
 
 - id: tinycrypt-0.2.5

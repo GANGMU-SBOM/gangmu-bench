@@ -54,7 +54,7 @@
 - id: libcoap-4.3.4
   git: https://github.com/obgm/libcoap
   ref: v4.3.4
-  expect: {rule: generic/libcoap, version: 4.3.4}
+  expect: {rule: generic/libcoap, version: 4.3.4, bundled: [generic/uthash]}
   variants:
     - pristine
     - strip: [configure.ac, ChangeLog]
